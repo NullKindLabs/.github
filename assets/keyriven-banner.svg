@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-label="Keyriven — Related project maintained by prakhar-1005">
+  <title>Keyriven — Related project maintained by prakhar-1005</title>
+  <defs>
+    <radialGradient id="ckDGlow" cx="7%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#89B4FA" stop-opacity="0.12"/>
+      <stop offset="70%" stop-color="#A6E3A1" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0C0E12" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ckDClip">
+      <rect width="920" height="132" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ckDClip)">
+    <rect width="920" height="132" fill="#0C0E12"/>
+    <rect width="920" height="132" fill="url(#ckDGlow)"/>
+
+    <!-- Keyriven mark tile (from prakhar-1005/keyriven/apps/desktop/data/keyriven.svg) -->
+    <g transform="translate(28, 28) scale(0.59375)">
+      <rect width="128" height="128" rx="28" fill="#1E1E2E" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.6"/>
+      <path d="M34 40 L58 64 L34 88" fill="none" stroke="#89B4FA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="68" y="80" width="28" height="10" rx="5" fill="#A6E3A1"/>
+    </g>
+
+    <g font-family="Arial, sans-serif">
+      <text x="130" y="63" font-size="42" font-weight="700" fill="#fafafa">Keyriven</text>
+      <text x="132" y="96" font-size="23" fill="#bbc0cc">Keyboard launcher</text>
+    </g>
+    <rect x="554" y="31" width="332" height="70" rx="18" fill="#191b22" stroke="#343740"/>
+    <g stroke="#a8caff" stroke-width="3.5" fill="none" stroke-linecap="round">
+      <circle cx="590" cy="63" r="12"/><path d="M599 72l10 10"/>
+    </g>
+    <text x="630" y="75" font-family="monospace" font-size="25" fill="#e6ebf6">monitor</text>
+    <path d="M741 51v30" stroke="#89b4fa" stroke-width="2"/>
+    <rect x="820" y="46" width="49" height="40" rx="9" fill="#282c36" stroke="#424858"/>
+    <path d="M855 58v11h-21l6 -6m-6 6 6 6" stroke="#c7cedb" stroke-width="2" fill="none"/>
+  </g>
+  <rect x="0.75" y="0.75" width="918.5" height="130.5" rx="11.25" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>

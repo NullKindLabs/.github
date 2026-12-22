@@ -1,21 +1,21 @@
 <p align="center">
-  <a href="https://github.com/NullKindLabs">
-    <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/header.svg" alt="NullKindLabs" width="100%">
-  </a>
+  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/header.svg" alt="NullKindLabs" width="100%">
 </p>
 
-Quiet, native software for hardware and everyday computing — built on open standards with local control.
+We build open-source tools for your desktop.
 
-## Glim
+<a href="https://github.com/NullKindLabs/glim">
+  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/glim-banner.svg" alt="Glim — External monitor control" width="100%">
+</a>
 
-Native macOS control for external DDC/CI monitors, regardless of brand. Adjust brightness and hardware settings from a cache-first dashboard, cursor-aware F1/F2 keys with a floating HUD, safe vendor-code discovery, or a monitor-only AI assistant with undo.
+Adjust your external monitor’s brightness with the F1 and F2 keys. Glim controls the display under your cursor and works with DDC/CI monitors on Apple Silicon Macs.
 
-macOS 14+ (Apple Silicon) · SwiftUI · MIT  
-[**Repository**](https://github.com/NullKindLabs/glim) · [**Latest release**](https://github.com/NullKindLabs/glim/releases/latest)
+**macOS 14+** · [Download Glim](https://github.com/NullKindLabs/glim/releases/latest) · [Source](https://github.com/NullKindLabs/glim)
 
-## Keyriven
+<a href="https://github.com/prakhar-1005/keyriven">
+  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/keyriven-banner.svg" alt="Keyriven — Keyboard launcher" width="100%">
+</a>
 
-Keyboard-first, cross-platform launcher for opening apps, finding files, calculating, and querying your own OpenAI-compatible AI provider. Built independently by [prakhar&#8209;1005](https://github.com/prakhar-1005).
+Launch apps, find files and run calculations from one search bar. Connect your own AI provider to ask questions. Built by [prakhar-1005](https://github.com/prakhar-1005).
 
-macOS, Windows, Linux · Rust · MIT  
-[**Repository**](https://github.com/prakhar-1005/keyriven) · [**Releases**](https://github.com/prakhar-1005/keyriven/releases)
+**macOS · Windows · Linux** · [Download Keyriven](https://github.com/prakhar-1005/keyriven/releases) · [Source](https://github.com/prakhar-1005/keyriven)

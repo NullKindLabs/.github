@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-label="Glim — Featured NullKindLabs project">
+  <title>Glim — Featured NullKindLabs project</title>
+  <defs>
+    <radialGradient id="cgDGlow" cx="7%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#FF654F" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#EB4058" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0C0E12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cgDBar" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="90">
+      <stop offset="0%" stop-color="#FFAB70"/>
+      <stop offset="50%" stop-color="#FF654F"/>
+      <stop offset="100%" stop-color="#EB4058"/>
+    </linearGradient>
+    <clipPath id="cgDClip">
+      <rect width="920" height="132" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cgDClip)">
+    <rect width="920" height="132" fill="#0C0E12"/>
+    <rect width="920" height="132" fill="url(#cgDGlow)"/>
+
+    <!-- Glim official mark tile (exact geometry from NullKindLabs/glim/DESIGN.md) -->
+    <rect x="28" y="28" width="76" height="76" rx="17" fill="#14161B" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <g transform="translate(41, 41) scale(0.50)">
+      <g transform="translate(50 50) skewX(-16) translate(-50 -50)" fill="url(#cgDBar)">
+        <rect x="16" y="31" width="16" height="46" rx="8"/>
+        <rect x="42" y="10" width="16" height="80" rx="8"/>
+        <rect x="68" y="45" width="16" height="32" rx="8"/>
+      </g>
+      <path d="M83 6 C85 18 88 21 99 23 C88 25 85 28 83 40 C81 28 78 25 67 23 C78 21 81 18 83 6 Z" fill="#FFD59F"/>
+    </g>
+
+    <g font-family="Arial, sans-serif">
+      <text x="130" y="63" font-size="42" font-weight="700" fill="#fafafa">Glim</text>
+      <text x="132" y="96" font-size="23" fill="#bbc0cc">External monitor control</text>
+    </g>
+    <rect x="554" y="31" width="332" height="70" rx="18" fill="#191b22" stroke="#343740"/>
+    <g transform="translate(594 66)" stroke="#ffba80" stroke-width="3" stroke-linecap="round" fill="none">
+      <circle r="9"/>
+      <path d="M0 -16v-4 M0 16v4 M16 0h4 M-16 0h-4 M11 11l3 3 M-11 -11l-3 -3 M11 -11l3 -3 M-11 11l-3 3"/>
+    </g>
+    <rect x="634" y="61" width="221" height="10" rx="5" fill="#393942"/>
+    <linearGradient id="warm"><stop stop-color="#eb4058"/><stop offset="1" stop-color="#ffd59f"/></linearGradient>
+    <rect x="634" y="61" width="157" height="10" rx="5" fill="url(#warm)"/>
+    <circle cx="791" cy="66" r="11" fill="#fff4e8"/>
+  </g>
+  <rect x="0.75" y="0.75" width="918.5" height="130.5" rx="11.25" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>
