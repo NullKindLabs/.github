@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-label="Keyriven — Related project maintained by prakhar-1005">
+  <title>Keyriven — Related project maintained by prakhar-1005</title>
+  <defs>
+    <radialGradient id="ckLGlow" cx="7%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#89B4FA" stop-opacity="0.08"/>
+      <stop offset="70%" stop-color="#A6E3A1" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#F7F7F5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ckLClip">
+      <rect width="920" height="132" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ckLClip)">
+    <rect width="920" height="132" fill="#F7F7F5"/>
+    <rect width="920" height="132" fill="url(#ckLGlow)"/>
+
+    <!-- Keyriven mark tile (from prakhar-1005/keyriven/apps/desktop/data/keyriven.svg) -->
+    <g transform="translate(28, 28) scale(0.59375)">
+      <rect width="128" height="128" rx="28" fill="#1E1E2E" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.6"/>
+      <path d="M34 40 L58 64 L34 88" fill="none" stroke="#89B4FA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="68" y="80" width="28" height="10" rx="5" fill="#A6E3A1"/>
+    </g>
+
+    <!-- Text block -->
+    <text x="128" y="58" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="36" font-weight="700" letter-spacing="-1.1" fill="#08090B">Keyriven</text>
+    <rect x="288" y="34" width="248" height="26" rx="13" fill="#EAEAE5" stroke="#08090B" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="412" y="51.5" text-anchor="middle" font-family='ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="500" letter-spacing="0.7" fill="#3D434D">RELATED · PRAKHAR-1005</text>
+
+    <text x="128" y="94" font-family='"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif Display", "Liberation Serif", serif' font-size="22" fill="#4A505A">Everything within reach.</text>
+
+    <!-- Right pill -->
+    <rect x="742" y="48" width="150" height="36" rx="8" fill="#EAEAE5" stroke="#08090B" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="817" y="71.5" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="500" fill="#1A1D24">v0.1.0-alpha.7</text>
+  </g>
+  <rect x="0.75" y="0.75" width="918.5" height="130.5" rx="11.25" fill="none" stroke="#08090B" stroke-opacity="0.10" stroke-width="1"/>
+</svg>

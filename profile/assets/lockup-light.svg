@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" width="420" height="96" role="img" aria-label="NullKindLabs horizontal lockup for light surfaces">
+  <title>NullKindLabs horizontal lockup for light surfaces</title>
+  <defs>
+    <linearGradient id="lkLSlash" x1="49" y1="98" x2="79" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EB4058"/>
+      <stop offset="50%" stop-color="#FF654F"/>
+      <stop offset="100%" stop-color="#FFD59F"/>
+    </linearGradient>
+    <mask id="lkLCut" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect width="128" height="128" fill="#FFFFFF"/>
+      <line x1="45" y1="107" x2="83" y2="21" stroke="#000000" stroke-width="15.8" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <g transform="translate(4, 2) scale(0.72)">
+    <path d="M 107.50 64.00 L 107.47 65.96 L 107.37 67.90 L 107.20 69.81 L 106.96 71.67 L 106.66 73.48 L 106.30 75.21 L 105.87 76.85 L 105.37 78.39 L 104.81 79.83 L 104.19 81.15 L 103.50 82.33 L 102.76 83.39 L 101.95 84.30 L 101.09 85.07 L 100.17 85.69 L 99.19 86.17 L 98.16 86.49 L 97.08 86.66 L 95.94 86.69 L 94.76 86.58 L 93.53 86.32 L 92.25 85.93 L 90.93 85.41 L 89.57 84.78 L 88.17 84.02 L 86.73 83.16 L 85.26 82.19 L 83.75 81.14 L 82.21 80.00 L 80.65 78.78 L 79.06 77.49 L 77.44 76.14 L 75.81 74.74 L 74.15 73.29 L 72.49 71.80 L 70.80 70.28 L 69.11 68.73 L 67.41 67.17 L 65.71 65.59 L 64.00 64.00 L 62.29 62.41 L 60.59 60.83 L 58.89 59.27 L 57.20 57.72 L 55.51 56.20 L 53.85 54.71 L 52.19 53.26 L 50.56 51.86 L 48.94 50.51 L 47.35 49.22 L 45.79 48.00 L 44.25 46.86 L 42.74 45.81 L 41.27 44.84 L 39.83 43.98 L 38.43 43.22 L 37.07 42.59 L 35.75 42.07 L 34.47 41.68 L 33.24 41.43 L 32.06 41.31 L 30.92 41.34 L 29.84 41.51 L 28.81 41.83 L 27.83 42.31 L 26.91 42.93 L 26.05 43.70 L 25.24 44.61 L 24.50 45.67 L 23.81 46.85 L 23.19 48.17 L 22.63 49.61 L 22.13 51.15 L 21.70 52.79 L 21.34 54.52 L 21.04 56.33 L 20.80 58.19 L 20.63 60.10 L 20.53 62.04 L 20.50 64.00 L 20.53 65.96 L 20.63 67.90 L 20.80 69.81 L 21.04 71.67 L 21.34 73.48 L 21.70 75.21 L 22.13 76.85 L 22.63 78.39 L 23.19 79.83 L 23.81 81.15 L 24.50 82.33 L 25.24 83.39 L 26.05 84.30 L 26.91 85.07 L 27.83 85.69 L 28.81 86.17 L 29.84 86.49 L 30.92 86.66 L 32.06 86.69 L 33.24 86.58 L 34.47 86.32 L 35.75 85.93 L 37.07 85.41 L 38.43 84.78 L 39.83 84.02 L 41.27 83.16 L 42.74 82.19 L 44.25 81.14 L 45.79 80.00 L 47.35 78.78 L 48.94 77.49 L 50.56 76.14 L 52.19 74.74 L 53.85 73.29 L 55.51 71.80 L 57.20 70.28 L 58.89 68.73 L 60.59 67.17 L 62.29 65.59 L 64.00 64.00 L 65.71 62.41 L 67.41 60.83 L 69.11 59.27 L 70.80 57.72 L 72.49 56.20 L 74.15 54.71 L 75.81 53.26 L 77.44 51.86 L 79.06 50.51 L 80.65 49.22 L 82.21 48.00 L 83.75 46.86 L 85.26 45.81 L 86.73 44.84 L 88.17 43.98 L 89.57 43.22 L 90.93 42.59 L 92.25 42.07 L 93.53 41.68 L 94.76 41.43 L 95.94 41.31 L 97.08 41.34 L 98.16 41.51 L 99.19 41.83 L 100.17 42.31 L 101.09 42.93 L 101.95 43.70 L 102.76 44.61 L 103.50 45.67 L 104.19 46.85 L 104.81 48.17 L 105.37 49.61 L 105.87 51.15 L 106.30 52.79 L 106.66 54.52 L 106.96 56.33 L 107.20 58.19 L 107.37 60.10 L 107.47 62.04 Z" fill="none" stroke="#08090B" stroke-width="9.4" stroke-linecap="round" stroke-linejoin="round" mask="url(#lkLCut)"/>
+    <line x1="49" y1="98" x2="79" y2="30" stroke="url(#lkLSlash)" stroke-width="8.8" stroke-linecap="round"/>
+  </g>
+  <text x="108" y="63" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="44" font-weight="700" letter-spacing="-1.6" fill="#08090B">NullKind<tspan font-weight="400" fill="#5F6570" letter-spacing="-1.2">Labs</tspan></text>
+</svg>
