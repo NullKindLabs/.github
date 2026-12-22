@@ -16,6 +16,6 @@ Adjust your external monitor’s brightness with the F1 and F2 keys. Glim contro
   <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/keyriven-banner.svg" alt="Keyriven — Keyboard launcher" width="100%">
 </a>
 
-Launch apps, find files and run calculations from one search bar. Connect your own AI provider to ask questions. Built by [prakhar-1005](https://github.com/prakhar-1005).
+Launch apps, find files and run calculations from one search bar. Connect your own AI provider to ask questions.
 
 **macOS · Windows · Linux** · [Download Keyriven](https://github.com/prakhar-1005/keyriven/releases) · [Source](https://github.com/prakhar-1005/keyriven)
