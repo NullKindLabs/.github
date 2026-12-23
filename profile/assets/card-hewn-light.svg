@@ -26,7 +26,7 @@
     <text x="128" y="94" font-family='"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif Display", "Liberation Serif", serif' font-size="22" fill="#4A505A">Dictate locally. Paste straight at your cursor.</text>
 
     <rect x="744" y="48" width="148" height="36" rx="8" fill="#08090B"/>
-    <text x="818" y="71.5" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="14" font-weight="600" fill="#F7F7F5">v0.1.0-alpha.2</text>
+    <text x="818" y="71.5" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="14" font-weight="600" fill="#F7F7F5">v0.1.0-alpha.3</text>
   </g>
   <rect x="0.75" y="0.75" width="918.5" height="130.5" rx="11.25" fill="none" stroke="#08090B" stroke-opacity="0.11" stroke-width="1"/>
 </svg>
