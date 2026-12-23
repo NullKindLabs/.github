@@ -19,3 +19,11 @@ Adjust your external monitor’s brightness with the F1 and F2 keys. Glim contro
 Launch apps, find files and run calculations from one search bar. Connect your own AI provider to ask questions.
 
 **macOS · Windows · Linux** · [Download Keyriven](https://github.com/NullKindLabs/keyriven/releases) · [Source](https://github.com/NullKindLabs/keyriven)
+
+<a href="https://github.com/NullKindLabs/Hewn">
+  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/hewn-banner.svg" alt="Hewn — Offline dictation for macOS" width="100%">
+</a>
+
+Hold Option, speak, and release to transcribe speech locally on Apple Silicon and paste straight at your cursor. No accounts, telemetry, or cloud inference.
+
+**macOS 13+** · [Download Hewn](https://github.com/NullKindLabs/Hewn/releases) · [Source](https://github.com/NullKindLabs/Hewn)
