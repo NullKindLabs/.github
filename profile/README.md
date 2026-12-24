@@ -27,3 +27,11 @@ Launch apps, find files and run calculations from one search bar. Connect your o
 Hold Option, speak, and release to transcribe speech locally on Apple Silicon and paste straight at your cursor. No accounts, telemetry, or cloud inference.
 
 **macOS 13+** · [Download Hewn](https://github.com/NullKindLabs/Hewn/releases) · [Source](https://github.com/NullKindLabs/Hewn)
+
+<a href="https://github.com/NullKindLabs/openfall">
+  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/openfall-banner.svg" alt="Openfall — Voice control for Mac apps" width="100%">
+</a>
+
+Press Option + Space and say what you want to do. Openfall can open apps, search websites and type for you. Speech recognition runs on your Mac. Connect your own AI provider for multi-step tasks.
+
+**macOS 26+ · Apple Silicon** · [Download Openfall](https://github.com/NullKindLabs/openfall/releases/latest) · [Source](https://github.com/NullKindLabs/openfall)
