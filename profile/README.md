@@ -13,12 +13,12 @@ Press Option + Space and say what you want to do. Openfall can open apps, search
 **macOS 26+ · Apple Silicon** · [Download Openfall](https://github.com/NullKindLabs/openfall/releases/latest) · [Source](https://github.com/NullKindLabs/openfall)
 
 <a href="https://github.com/NullKindLabs/afterquill">
-  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/afterquill-banner.svg" alt="Afterquill — Offline dictation for macOS" width="100%">
+  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/afterquill-banner.svg" alt="Afterquill — Offline dictation in 22 languages" width="100%">
 </a>
 
-Hold Option, speak, and release to transcribe speech locally on Apple Silicon and paste straight at your cursor. No accounts, telemetry, or cloud inference.
+Hold a key and speak, and Afterquill types it at your cursor. It has 22 languages, some still in beta, and can turn Kannada, Hindi and others into English. Kannada needs extra downloads. Your voice and text stay on your computer.
 
-**macOS 13+ · Apple Silicon** · [Download Afterquill](https://github.com/NullKindLabs/afterquill/releases) · [Source](https://github.com/NullKindLabs/afterquill)
+**macOS 13+ (Apple Silicon) · Windows · Linux** · [Download Afterquill](https://github.com/NullKindLabs/afterquill/releases) · [Source](https://github.com/NullKindLabs/afterquill)
 
 <a href="https://github.com/NullKindLabs/glim">
   <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/glim-banner.svg" alt="Glim — External monitor control" width="100%">
