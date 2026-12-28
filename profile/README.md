@@ -4,13 +4,13 @@
 
 We build open-source tools for your desktop.
 
-<a href="https://github.com/NullKindLabs/openfall">
-  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/openfall-banner.svg" alt="Openfall — Voice control for Mac apps" width="100%">
+<a href="https://github.com/NullKindLabs/windwake">
+  <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/windwake-banner.svg" alt="Windwake — Say it, and your Mac does it." width="100%">
 </a>
 
-Press Option + Space and say what you want to do. Openfall can open apps, search websites and type for you. Speech recognition runs on your Mac. Multi-step tasks need your own OpenCode key, and voice needs the free Hex app.
+Press Option + Space, say or type what you want, and stay in control. Windwake opens your apps and sites, reads window controls through macOS Accessibility, and acts step by step with your guardrails. Speech recognition runs on your Mac, and multi-step tasks need your own AI provider key.
 
-**macOS 26+ · Apple Silicon** · [Download Openfall](https://github.com/NullKindLabs/openfall/releases/latest) · [Source](https://github.com/NullKindLabs/openfall)
+**macOS 26+ · Apple Silicon** · [Download Windwake](https://github.com/NullKindLabs/windwake/releases/latest) · [Source](https://github.com/NullKindLabs/windwake)
 
 <a href="https://github.com/NullKindLabs/afterquill">
   <img src="https://raw.githubusercontent.com/NullKindLabs/.github/main/assets/afterquill-banner.svg" alt="Afterquill — Offline dictation in 22 languages" width="100%">
