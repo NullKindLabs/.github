@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-label="Windwake — Say it, and your Mac does it.">
+  <title>Windwake — Say it, and your Mac does it.</title>
+  <defs>
+    <radialGradient id="wwGlow" cx="7%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#63CBFF" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#2165EF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0C0E12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wwRightGlow" cx="82%" cy="52%" r="38%">
+      <stop offset="0%" stop-color="#2165EF" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#0C1F42" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0C0E12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="highwindIceBg" x1=".3" y1="0" x2=".65" y2="1">
+      <stop offset="0%" stop-color="#E5FAFF"/>
+      <stop offset="54%" stop-color="#94D9FF"/>
+      <stop offset="100%" stop-color="#5EAAFF"/>
+    </linearGradient>
+    <linearGradient id="wwFlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#63CBFF" stop-opacity="0.15"/>
+      <stop offset="35%" stop-color="#63CBFF" stop-opacity="0.75"/>
+      <stop offset="68%" stop-color="#2165EF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#31C7E9" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="wwClip">
+      <rect width="920" height="132" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#wwClip)">
+    <rect width="920" height="132" fill="#0C0E12"/>
+    <rect width="920" height="132" fill="url(#wwGlow)"/>
+    <rect width="920" height="132" fill="url(#wwRightGlow)"/>
+
+    <!-- Airflow ribbon -->
+    <g fill="none" stroke="url(#wwFlow)" stroke-width="1.1">
+      <path d="M430 106 C528 97 578 48 654 62 C722 75 764 92 828 74 C868 62 898 46 940 50" stroke-opacity=".12"/>
+      <path d="M432 102 C530 92 582 45 658 59 C724 72 766 90 830 72 C870 60 900 45 940 49" stroke-opacity=".17"/>
+      <path d="M434 98 C532 87 586 42 662 56 C726 69 768 88 832 70 C872 58 902 44 940 48" stroke-opacity=".22"/>
+      <path d="M436 94 C534 82 590 39 666 53 C728 66 770 86 834 68 C874 56 904 43 940 47" stroke-opacity=".27"/>
+      <path d="M438 90 C536 77 594 36 670 50 C730 63 772 84 836 66 C876 54 906 42 940 46" stroke-opacity=".32"/>
+      <path d="M440 86 C538 72 598 33 674 47 C732 60 774 82 838 64 C878 52 908 41 940 45" stroke-opacity=".28"/>
+      <path d="M442 82 C540 67 602 30 678 44 C734 57 776 80 840 62 C880 50 910 40 940 44" stroke-opacity=".24"/>
+      <path d="M444 78 C542 62 606 27 682 41 C736 54 778 78 842 60 C882 48 912 39 940 43" stroke-opacity=".20"/>
+      <path d="M446 74 C544 57 610 24 686 38 C738 51 780 76 844 58 C884 46 914 38 940 42" stroke-opacity=".16"/>
+      <path d="M424 118 C536 112 604 72 690 82 C750 89 790 102 850 90 C884 83 910 72 940 76" stroke-opacity=".10"/>
+    </g>
+
+    <!-- Highwind Ice app icon (exact geometry from NullKindLabs/windwake assets/windwake/icon.svg) -->
+    <g transform="translate(26.48 26.48) scale(0.7916667)">
+      <rect x="2" y="2" width="96" height="96" rx="23" fill="url(#highwindIceBg)" stroke="#FFFFFF" stroke-opacity="0.3333" stroke-width="1.1"/>
+      <path d="M23 52A30 30 0 0 1 80 36C57 26 39 54 23 52Z" fill="#1348B1"/>
+      <path d="M10 55C43 70 61 21 90 48C65 39 45 88 10 55ZM26 71C50 80 65 48 84 55C66 59 56 91 26 71Z" fill="#1663CA"/>
+    </g>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <text x="130" y="63" font-size="42" font-weight="700" fill="#fafafa">Windwake</text>
+      <text x="132" y="96" font-size="22" fill="#bbc0cc">Say it, and your Mac does it.</text>
+    </g>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" text-anchor="middle" font-size="20" font-weight="600">
+      <rect x="566" y="40" width="142" height="52" rx="12" fill="#0B1B35" stroke="#2F5B96" stroke-width="1.5"/>
+      <rect x="742" y="40" width="126" height="52" rx="12" fill="#0B1B35" stroke="#2F5B96" stroke-width="1.5"/>
+      <text x="637" y="73" fill="#E5F4FF">⌥ Option</text>
+      <text x="725" y="73" fill="#63CBFF">+</text>
+      <text x="805" y="73" fill="#E5F4FF">Space</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="918.5" height="130.5" rx="11.25" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.5"/>
+</svg>
